@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mahmoud Al Hussein — IT Administrator & Infrastructure</title>
+    <meta
+      name="description"
+      content="Portfolio of Mahmoud Al Hussein, IT Administrator specializing in server administration, network troubleshooting, access security, and cloud-focused infrastructure."
+    />
+    <meta name="author" content="Mahmoud Al Hussein" />
+    <meta
+      name="keywords"
+      content="Mahmoud Al Hussein, IT Administrator, IT Support, Infrastructure, Networking, Cybersecurity, Cloud Computing, System Administration, Aleppo, Syria"
+    />
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Mahmoud Al Hussein" />
+    <meta property="og:title" content="Mahmoud Al Hussein — IT Administrator & Infrastructure" />
+    <meta
+      property="og:description"
+      content="IT Administrator with hands-on experience in enterprise IT operations, server and network administration, access security, and technical coordination."
+    />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="ar_SY" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Mahmoud Al Hussein — IT Administrator & Infrastructure" />
+    <meta
+      name="twitter:description"
+      content="IT Administrator specializing in server administration, network troubleshooting, access security, and cloud-focused infrastructure."
+    />
+
+    <!-- Favicon & Theme -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#0B1120" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#F8FAFC" media="(prefers-color-scheme: light)" />
+
+    <!-- Fonts: Plus Jakarta Sans (Display), DM Sans (Body), IBM Plex Sans Arabic (AR RTL), JetBrains Mono (IDs/Data) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent theme and direction flash on initial load -->
+    <script>
+      (function () {
+        try {
+          var savedTheme = localStorage.getItem('mahmoud-portfolio-theme');
+          if (savedTheme === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+          var savedLang = localStorage.getItem('mahmoud-portfolio-lang');
+          if (savedLang === 'ar') {
+            document.documentElement.lang = 'ar';
+            document.documentElement.dir = 'rtl';
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Structured Data (Schema.org Person) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Mahmoud Al Hussein",
+        "jobTitle": "IT Administrator | IT Support & Infrastructure",
+        "email": "mailto:Engmahmoud041@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Aleppo",
+          "addressCountry": "SY"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Al-Shahbaa Private University"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/engmahmood",
+          "https://github.com/engmahmoud041-ship-it"
+        ],
+        "knowsAbout": [
+          "Server Administration",
+          "IT Infrastructure",
+          "Network Troubleshooting",
+          "MikroTik Monitoring",
+          "Access Security",
+          "Intrusion Detection Systems",
+          "Cloud Computing",
+          "Cybersecurity"
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-[#F8FAFC] text-[#0F172A] dark:bg-[#0B1120] dark:text-[#F8FAFC] antialiased selection:bg-[#0284C7]/20 selection:text-[#0F172A] dark:selection:bg-[#38BDF8]/25 dark:selection:text-[#F8FAFC]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+# Update the Sitemap URL below after deploying to your free Cloudflare Pages or GitHub Pages URL.
+User-agent: *
+Allow: /
+
+# Example: Sitemap: https://your-project.pages.dev/sitemap.xml
+Sitemap: /sitemap.xml
