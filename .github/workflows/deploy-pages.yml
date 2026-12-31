@@ -9,14 +9,14 @@ permissions:
   contents: read
   pages: write
   id-token: write
-run: npx vite build --base=/
+
 concurrency:
   group: 'pages'
   cancel-in-progress: false
 
 jobs:
   build:
-    
+    runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -30,7 +30,7 @@ jobs:
         run: npm install --legacy-peer-deps
 
       - name: Build static site
-        run: npx vite build --base=/mahmoud-alhussein-portfolio/
+        run: npx vite build --base=/
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
